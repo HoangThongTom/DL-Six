@@ -28,3 +28,4 @@ Thư mục này chứa đề cương presentation cho từng lab. Mỗi file là
 * [Lab 03 — Hugging Face](presentation_lab_03.md)
 * [Lab 04 — CNN và object detection](presentation_lab_04.md)
 * [Lab 05 — RNN cho dữ liệu chuỗi](presentation_lab_05.md)
+* [Topic VLM — CLIP và đối sánh ảnh – văn bản](presentation_topic_vlm_clip.md)
