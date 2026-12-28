@@ -1,7 +1,7 @@
 # Deep Learning Labs
 
 * **Mô tả:** Repository chứa đề bài thực hành (lab) và đề cương presentation môn Học Sâu (Deep Learning), dựa trên bộ slide trong thư mục `Tài liệu DL`.
-* **Phạm vi:** Repo chỉ ghi đề bài. Không chứa mã nguồn, không chứa lời giải, không chứa kết quả thực nghiệm.
+* **Phạm vi:** Repo ghi đề bài, presentation và kết quả thực nghiệm (thư mục `output/` của từng lab). Repo không chứa mã nguồn giải và không chứa dữ liệu; dữ liệu lưu trên Google Drive.
 
 ## Nguồn tài liệu
 
@@ -30,7 +30,7 @@ DL-Labs/
 │   │   ├── description_lab_01.md         # Đề bài chi tiết
 │   │   ├── presentation_lab_01.md        # Đề cương presentation
 │   │   ├── report/                       # Báo cáo (index.html, assets/)
-│   │   ├── output/                       # Kết quả thực nghiệm (bỏ qua bởi Git)
+│   │   ├── output/                       # Kết quả thực nghiệm (đưa vào Git)
 │   │   ├── data/                         # Dữ liệu (bỏ qua bởi Git)
 │   │   └── fashionmnist_pytorch.ipynb    # Notebook của lab
 │   ├── lab02/ ...

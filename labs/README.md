@@ -11,14 +11,15 @@ labs/
     ├── description_lab_0X.md   # Đề bài chi tiết: đề gốc, yêu cầu, sản phẩm, tiêu chí nghiệm thu
     ├── presentation_lab_0X.md  # Đề cương presentation của lab
     ├── report/                 # Báo cáo: index.html (trang báo cáo), assets/
-    └── output/                 # Kết quả thực nghiệm (không đưa vào Git)
+    └── output/                 # Kết quả thực nghiệm (đưa vào Git)
 ```
 
 Quy ước thư mục:
 
 * `report/index.html`: trang báo cáo tĩnh của lab. Hiện chỉ là khung, chưa có kết quả. Không chứa mã nguồn của lab.
 * `report/assets/`: hình ảnh và tài nguyên cho trang báo cáo.
-* `output/`: nơi lưu kết quả chạy thực nghiệm (checkpoint, đồ thị, ảnh, bảng điểm). Thư mục này bị `.gitignore` bỏ qua, chỉ giữ `.gitkeep`.
+* `output/`: nơi lưu kết quả chạy thực nghiệm (checkpoint, đồ thị, ảnh, bảng điểm). Nội dung trong `output/` được đưa vào Git.
+* `data/`: dữ liệu của lab. Không đưa vào Git; dữ liệu được lưu trên Google Drive (xem mục "Dữ liệu đã tải về").
 
 ## Cấu trúc của một file `description_lab_0X.md`
 
@@ -43,13 +44,13 @@ Quy ước thư mục:
 ## Nguyên tắc của repo
 
 * Chỉ ghi đề bài. Không viết mã nguồn, không viết lời giải, không ghi kết quả.
-* Không thêm dữ liệu, checkpoint hoặc output vào Git.
+* Không thêm dữ liệu vào Git. Dữ liệu lưu trên Google Drive. Kết quả thực nghiệm trong `output/` được đưa vào Git.
 * Đề bài gốc từ slide luôn được giữ nguyên văn và ghi rõ nguồn.
 * Nếu đề trong slide không đầy đủ, ghi rõ phần nào là diễn giải.
 
 ## Dữ liệu đã tải về
 
-Dữ liệu nằm trong `data/` của từng lab và không đưa vào Git (xem `.gitignore`).
+Dữ liệu nằm trong `data/` của từng lab và không đưa vào Git (xem `.gitignore`). Dữ liệu được lưu và chia sẻ qua Google Drive; xem liên kết trong mục này.
 
 | Lab | Thư mục | Nội dung | Nguồn |
 | --- | --- | --- | --- |

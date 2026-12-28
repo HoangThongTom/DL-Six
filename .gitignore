@@ -2,8 +2,6 @@
 **/data/*
 !**/data/.gitkeep
 outputs/
-**/output/*
-!**/output/.gitkeep
 *.pt
 *.pth
 *.ckpt
