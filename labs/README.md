@@ -43,19 +43,19 @@ Quy ước thư mục:
 
 ## Nguyên tắc của repo
 
-* Chỉ ghi đề bài. Không viết mã nguồn, không viết lời giải, không ghi kết quả.
+* Ghi đề bài, presentation và kết quả thực nghiệm. Không viết mã nguồn, không viết lời giải.
 * Không thêm dữ liệu vào Git. Dữ liệu lưu trên Google Drive. Kết quả thực nghiệm trong `output/` được đưa vào Git.
 * Đề bài gốc từ slide luôn được giữ nguyên văn và ghi rõ nguồn.
 * Nếu đề trong slide không đầy đủ, ghi rõ phần nào là diễn giải.
 
 ## Dữ liệu đã tải về
 
-Dữ liệu nằm trong `data/` của từng lab và không đưa vào Git (xem `.gitignore`). Dữ liệu được lưu và chia sẻ qua Google Drive; xem liên kết trong mục này.
+Dữ liệu nằm trong `data/` của từng lab và không đưa vào Git (xem `.gitignore`). Dữ liệu được lưu trên Google Drive, thư mục [DL-Labs-Data](https://drive.google.com/drive/folders/1irF6Pcap5cLvpXSF5JY1lhP_LyZG4ySs) (mở bằng link, không cần đăng nhập). Tải file về rồi giải nén vào `data/` của lab tương ứng.
 
-| Lab | Thư mục | Nội dung | Nguồn |
-| --- | --- | --- | --- |
-| Lab 01 | `lab01/data/FashionMNIST/raw/` | 4 file `.gz` và 4 file idx đã giải nén (train/test images và labels) | `https://ossci-datasets.s3.amazonaws.com/mnist/` |
-| Lab 02 | `lab02/data/` | `cifar-10-python.tar.gz` và thư mục đã giải nén `cifar-10-batches-py/` | `https://data.brainchip.com/dataset-mirror/cifar10/cifar-10-python.tar.gz` |
-| Lab 03 | `lab03/data/imdb/` | `train`, `test`, `unsupervised` (file parquet của Hugging Face) | `https://huggingface.co/datasets/stanfordnlp/imdb` |
-| Lab 04 | `lab04/data/coco128/` | 128 ảnh và 128 file nhãn YOLO (chỉ là bộ mẫu; thay bằng bộ dữ liệu lớp quy định nếu có) | `https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip` |
-| Lab 05 | `lab05/data/tinyshakespeare/input.txt` | Văn bản mẫu cho sinh văn bản theo ký tự (40.000 dòng) | `https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt` |
+| Lab | Thư mục | Nội dung | Nguồn | Google Drive |
+| --- | --- | --- | --- | --- |
+| Lab 01 | `lab01/data/FashionMNIST/raw/` | 4 file `.gz` và 4 file idx đã giải nén (train/test images và labels) | `https://ossci-datasets.s3.amazonaws.com/mnist/` | [lab01-fashionmnist](https://drive.google.com/drive/folders/1Ewn5sdoIeIny7tRi2C3jv1JWIWeRrxcW) |
+| Lab 02 | `lab02/data/` | `cifar-10-python.tar.gz` và thư mục đã giải nén `cifar-10-batches-py/` | `https://data.brainchip.com/dataset-mirror/cifar10/cifar-10-python.tar.gz` | [lab02-cifar10](https://drive.google.com/drive/folders/1bLUMefmOvQzrlfaS0otV9HQvYjZhjrhQ) (file nén) |
+| Lab 03 | `lab03/data/imdb/` | `train`, `test`, `unsupervised` (file parquet của Hugging Face) | `https://huggingface.co/datasets/stanfordnlp/imdb` | [lab03-imdb](https://drive.google.com/drive/folders/1hxAlW6DrKHhHkTzwohY2zYgMO7OhxLir) |
+| Lab 04 | `lab04/data/coco128/` | 128 ảnh và 128 file nhãn YOLO (chỉ là bộ mẫu; thay bằng bộ dữ liệu lớp quy định nếu có) | `https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip` | [lab04-coco128](https://drive.google.com/drive/folders/1kgCSp3dHT9P8W5Focj-ST3IYCGmgcZs2) |
+| Lab 05 | `lab05/data/tinyshakespeare/input.txt` | Văn bản mẫu cho sinh văn bản theo ký tự (40.000 dòng) | `https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt` | [lab05-tinyshakespeare](https://drive.google.com/drive/folders/1_ZpLqNT_GBLywKVERfatIqLoquX0in61) |

@@ -1,7 +1,7 @@
 # Deep Learning Labs
 
 * **Mô tả:** Repository chứa đề bài thực hành (lab) và đề cương presentation môn Học Sâu (Deep Learning), dựa trên bộ slide trong thư mục `Tài liệu DL`.
-* **Phạm vi:** Repo ghi đề bài, presentation và kết quả thực nghiệm (thư mục `output/` của từng lab). Repo không chứa mã nguồn giải và không chứa dữ liệu; dữ liệu lưu trên Google Drive.
+* **Phạm vi:** Repo ghi đề bài, presentation và kết quả thực nghiệm (thư mục `output/` của từng lab). Repo không chứa mã nguồn giải và không chứa dữ liệu; dữ liệu lưu trên [Google Drive](https://drive.google.com/drive/folders/1irF6Pcap5cLvpXSF5JY1lhP_LyZG4ySs).
 
 ## Nguồn tài liệu
 
