@@ -8,8 +8,16 @@ Thư mục này chứa đề bài của các bài thực hành môn Học Sâu. 
 labs/
 └── lab0X/
     ├── README.md               # Tóm tắt lab: mục tiêu, nội dung, sản phẩm cần nộp
-    └── description_lab_0X.md   # Đề bài chi tiết: đề gốc, yêu cầu, sản phẩm, tiêu chí nghiệm thu
+    ├── description_lab_0X.md   # Đề bài chi tiết: đề gốc, yêu cầu, sản phẩm, tiêu chí nghiệm thu
+    ├── report/                 # Báo cáo: index.html (trang báo cáo), assets/
+    └── output/                 # Kết quả thực nghiệm (không đưa vào Git)
 ```
+
+Quy ước thư mục:
+
+* `report/index.html`: trang báo cáo tĩnh của lab. Hiện chỉ là khung, chưa có kết quả. Không chứa mã nguồn của lab.
+* `report/assets/`: hình ảnh và tài nguyên cho trang báo cáo.
+* `output/`: nơi lưu kết quả chạy thực nghiệm (checkpoint, đồ thị, ảnh, bảng điểm). Thư mục này bị `.gitignore` bỏ qua, chỉ giữ `.gitkeep`.
 
 ## Cấu trúc của một file `description_lab_0X.md`
 
