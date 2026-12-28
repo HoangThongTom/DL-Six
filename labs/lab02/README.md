@@ -32,3 +32,7 @@ Thực hiện theo 7 bước trong slide: cài môi trường, nạp mô hình p
 * [Đề bài chi tiết](description_lab_02.md)
 * [Presentation](../../presentations/presentation_lab_02.md)
 * TensorBoard tutorial: https://pytorch.org/tutorials/intermediate/tensorboard_tutorial.html
+
+## File code
+
+* `transfer_finetune.py`: file code cua lab. Hien chi co ghi chu, chua co ma nguon.

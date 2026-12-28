@@ -38,3 +38,7 @@ Phần B — Object detection:
 * [Đề bài chi tiết](description_lab_04.md)
 * [Presentation](../../presentations/presentation_lab_04.md)
 * Object Detection From Scratch in PyTorch: https://github.com/christopherbate/ObjectDetectionFromScratch
+
+## File code
+
+* `cnn_object_detection.py`: file code cua lab. Hien chi co ghi chu, chua co ma nguon.

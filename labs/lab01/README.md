@@ -33,3 +33,7 @@ Làm quen quy trình PyTorch: tensor, Dataset/DataLoader, transforms, xây dựn
 * [Đề bài chi tiết](description_lab_01.md)
 * [Presentation](../../presentations/presentation_lab_01.md)
 * PyTorch basics: https://pytorch.org/tutorials/beginner/basics/intro.html
+
+## File code
+
+* `fashionmnist_pytorch.py`: file code cua lab. Hien chi co ghi chu, chua co ma nguon.

@@ -43,3 +43,7 @@ Làm quen thư viện Hugging Face. Dùng mô hình đã huấn luyện sẵn đ
 * [Presentation](../../presentations/presentation_lab_03.md)
 * Hugging Face fine-tuning: https://huggingface.co/docs/transformers/en/training#fine-tune-a-pretrained-model
 * Sentiment analysis blog: https://huggingface.co/blog/sentiment-analysis-python
+
+## File code
+
+* `huggingface_sentiment.py`: file code cua lab. Hien chi co ghi chu, chua co ma nguon.

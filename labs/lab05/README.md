@@ -31,3 +31,7 @@ Hiểu dữ liệu chuỗi và cách biểu diễn chuỗi cho RNN. Xây dựng 
 * [Presentation](../../presentations/presentation_lab_05.md)
 * char-rnn: https://github.com/karpathy/char-rnn
 * Word-Embedding-PyTorch: https://github.com/deependujha/Word-Embedding-PyTorch
+
+## File code
+
+* `rnn_sequence.py`: file code cua lab. Hien chi co ghi chu, chua co ma nguon.
