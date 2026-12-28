@@ -1,0 +1,54 @@
+# Deep Learning Labs
+
+* **Mô tả:** Repository chứa đề bài thực hành (lab) và đề cương presentation môn Học Sâu (Deep Learning), dựa trên bộ slide trong thư mục `Tài liệu DL`.
+* **Phạm vi:** Repo chỉ ghi đề bài. Không chứa mã nguồn, không chứa lời giải, không chứa kết quả thực nghiệm.
+
+## Nguồn tài liệu
+
+| Chương | File trong `Tài liệu DL` | Nội dung chính |
+| --- | --- | --- |
+| Chương 1 | `Chapter1. INTRODUCTION TO DEEP LEARNING.pdf` | Khái niệm, lịch sử, ứng dụng, bài toán chính, dataset |
+| Chương 2 | `Chapter 2 - ARTIFICIAL NEURAL NETWORKS.pdf` | ANN, MLP, lan truyền xuôi/ngược, hàm mất mát, hàm kích hoạt, quy trình PyTorch |
+| Chương 3 | `Chapter 3 - TRAINING DEEP NEURAL NETWORKS (1)-2.pdf` | Vòng huấn luyện PyTorch, validation, TensorBoard, gradient, regularization, transfer learning |
+| Chương 4 | `Chapter 4 - FINE-TUNE MODELS AND TRAINING ALGORITHMS-3.pdf` | Fine-tuning, optimizer, learning rate scheduler, gradient clipping, Hugging Face |
+| Chương 5 (phần 1) | `Chapter 5 - CNNs_Part1.pdf` | CNN: lớp tích chập, pooling, kiến trúc CNN nổi tiếng |
+| Chương 5 (phần 2) | `Chapter 5 - CNNs (part2) - Object_Detection_Survey.pptx.pdf` | Khảo sát object detection, anchor, label assignment |
+| Chương 6 | `Chapter 6 - RNNs.pdf` | RNN, LSTM, GRU, bidirectional RNN, encoder-decoder |
+
+
+## Cấu trúc thư mục
+
+```text
+DL-Labs/
+├── README.md                 # Giới thiệu repo, nguồn tài liệu, bảng lab
+├── docs/
+│   └── README.md             # Bảng đối chiếu Chương -> Practice -> Lab
+├── labs/
+│   ├── README.md             # Quản lý lab, cấu trúc chuẩn của một lab
+│   ├── lab01/
+│   │   ├── README.md         # Tóm tắt lab
+│   │   └── description_lab_01.md   # Đề bài chi tiết
+│   ├── lab02/ ...
+│   ├── lab03/ ...
+│   ├── lab04/ ...
+│   └── lab05/ ...
+└── presentations/
+    ├── README.md             # Hướng dẫn dùng đề cương presentation
+    └── presentation_lab_01.md ... presentation_lab_05.md
+```
+
+## Danh sách lab
+
+| Lab | Chủ đề | Nguồn trong slide | Đề bài | Presentation |
+| --- | --- | --- | --- | --- |
+| Lab 01 | Phân loại FashionMNIST với PyTorch | Chương 2 — Practice 1 | [description](labs/lab01/description_lab_01.md) | [presentation](presentations/presentation_lab_01.md) |
+| Lab 02 | Transfer learning và fine-tuning mô hình pretrained | Chương 3 — Practice 2 | [description](labs/lab02/description_lab_02.md) | [presentation](presentations/presentation_lab_02.md) |
+| Lab 03 | Hugging Face: sentiment analysis và fine-tuning | Chương 4 — Practice 3 | [description](labs/lab03/description_lab_03.md) | [presentation](presentations/presentation_lab_03.md) |
+| Lab 04 | CNN cho phân loại ảnh và object detection | Chương 5 — Practice 5 | [description](labs/lab04/description_lab_04.md) | [presentation](presentations/presentation_lab_04.md) |
+| Lab 05 | RNN, LSTM, GRU cho dữ liệu chuỗi | Chương 6 — Practice | [description](labs/lab05/description_lab_05.md) | [presentation](presentations/presentation_lab_05.md) |
+
+Chương 1 không có bài Practice trong slide. Chương 1 là kiến thức nền, được dùng làm phần mở đầu trong presentation của các lab.
+
+## Trạng thái
+
+Tất cả lab đang ở trạng thái **đề bài**. Chưa có triển khai, chưa có kết quả.

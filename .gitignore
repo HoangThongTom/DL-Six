@@ -1,0 +1,22 @@
+# Dataset va ket qua thuc nghiem (khong dua vao Git)
+data/
+outputs/
+*.pt
+*.pth
+*.ckpt
+
+# Python
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# He dieu hanh / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
