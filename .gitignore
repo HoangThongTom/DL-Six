@@ -1,5 +1,6 @@
 # Dataset va ket qua thuc nghiem (khong dua vao Git)
-data/
+**/data/*
+!**/data/.gitkeep
 outputs/
 *.pt
 *.pth
