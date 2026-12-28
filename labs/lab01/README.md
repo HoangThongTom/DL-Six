@@ -31,7 +31,7 @@ Làm quen quy trình PyTorch: tensor, Dataset/DataLoader, transforms, xây dựn
 ## Tài liệu
 
 * [Đề bài chi tiết](description_lab_01.md)
-* [Presentation](../../presentations/presentation_lab_01.md)
+* [Presentation](presentation_lab_01.md)
 * PyTorch basics: https://pytorch.org/tutorials/beginner/basics/intro.html
 
 ## File code

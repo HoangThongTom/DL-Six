@@ -28,7 +28,7 @@ Hiểu dữ liệu chuỗi và cách biểu diễn chuỗi cho RNN. Xây dựng 
 ## Tài liệu
 
 * [Đề bài chi tiết](description_lab_05.md)
-* [Presentation](../../presentations/presentation_lab_05.md)
+* [Presentation](presentation_lab_05.md)
 * char-rnn: https://github.com/karpathy/char-rnn
 * Word-Embedding-PyTorch: https://github.com/deependujha/Word-Embedding-PyTorch
 

@@ -36,7 +36,7 @@ Phần B — Object detection:
 ## Tài liệu
 
 * [Đề bài chi tiết](description_lab_04.md)
-* [Presentation](../../presentations/presentation_lab_04.md)
+* [Presentation](presentation_lab_04.md)
 * Object Detection From Scratch in PyTorch: https://github.com/christopherbate/ObjectDetectionFromScratch
 
 ## File code

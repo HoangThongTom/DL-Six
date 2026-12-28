@@ -128,5 +128,5 @@ Trình bày ngắn gọn trong báo cáo:
 ## 9. Quan hệ tài liệu
 
 * [README.md](README.md): tóm tắt lab.
-* [Presentation Lab 04](../../presentations/presentation_lab_04.md): đề cương trình bày.
+* [Presentation Lab 04](presentation_lab_04.md): đề cương trình bày.
 * Nguồn đề bài: `Tài liệu DL/Chapter 5 - CNNs_Part1.pdf`, trang Practice 5; `Tài liệu DL/Chapter 5 - CNNs (part2) - Object_Detection_Survey.pptx.pdf`.

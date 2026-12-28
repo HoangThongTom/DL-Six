@@ -133,5 +133,5 @@ Sau khi hoàn thành lab, sinh viên cần:
 ## 9. Quan hệ tài liệu
 
 * [README.md](README.md): tóm tắt lab.
-* [Presentation Lab 02](../../presentations/presentation_lab_02.md): đề cương trình bày.
+* [Presentation Lab 02](presentation_lab_02.md): đề cương trình bày.
 * Nguồn đề bài: `Tài liệu DL/Chapter 3 - TRAINING DEEP NEURAL NETWORKS (1)-2.pdf`, trang Practice 2.

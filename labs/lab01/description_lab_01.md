@@ -126,5 +126,5 @@ Sau khi hoàn thành lab, sinh viên cần:
 ## 9. Quan hệ tài liệu
 
 * [README.md](README.md): tóm tắt lab.
-* [Presentation Lab 01](../../presentations/presentation_lab_01.md): đề cương trình bày.
+* [Presentation Lab 01](presentation_lab_01.md): đề cương trình bày.
 * Nguồn đề bài: `Tài liệu DL/Chapter 2 - ARTIFICIAL NEURAL NETWORKS.pdf`, trang Practice 1.

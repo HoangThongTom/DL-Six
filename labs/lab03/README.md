@@ -40,7 +40,7 @@ Làm quen thư viện Hugging Face. Dùng mô hình đã huấn luyện sẵn đ
 ## Tài liệu
 
 * [Đề bài chi tiết](description_lab_03.md)
-* [Presentation](../../presentations/presentation_lab_03.md)
+* [Presentation](presentation_lab_03.md)
 * Hugging Face fine-tuning: https://huggingface.co/docs/transformers/en/training#fine-tune-a-pretrained-model
 * Sentiment analysis blog: https://huggingface.co/blog/sentiment-analysis-python
 

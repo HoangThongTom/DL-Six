@@ -26,26 +26,31 @@ DL-Labs/
 ├── labs/
 │   ├── README.md             # Quản lý lab, cấu trúc chuẩn của một lab
 │   ├── lab01/
-│   │   ├── README.md         # Tóm tắt lab
-│   │   └── description_lab_01.md   # Đề bài chi tiết
+│   │   ├── README.md                     # Tóm tắt lab
+│   │   ├── description_lab_01.md         # Đề bài chi tiết
+│   │   ├── presentation_lab_01.md        # Đề cương presentation
+│   │   ├── report/                       # Báo cáo (index.html, assets/)
+│   │   ├── output/                       # Kết quả thực nghiệm (bỏ qua bởi Git)
+│   │   ├── data/                         # Dữ liệu (bỏ qua bởi Git)
+│   │   └── fashionmnist_pytorch.ipynb    # Notebook của lab
 │   ├── lab02/ ...
 │   ├── lab03/ ...
 │   ├── lab04/ ...
 │   └── lab05/ ...
 └── presentations/
     ├── README.md             # Hướng dẫn dùng đề cương presentation
-    └── presentation_lab_01.md ... presentation_lab_05.md
+    └── presentation_topic_vlm_clip.md   # Đề cương topic VLM (CLIP)
 ```
 
 ## Danh sách lab
 
 | Lab | Chủ đề | Nguồn trong slide | Đề bài | Presentation |
 | --- | --- | --- | --- | --- |
-| Lab 01 | Phân loại FashionMNIST với PyTorch | Chương 2 — Practice 1 | [description](labs/lab01/description_lab_01.md) | [presentation](presentations/presentation_lab_01.md) |
-| Lab 02 | Transfer learning và fine-tuning mô hình pretrained | Chương 3 — Practice 2 | [description](labs/lab02/description_lab_02.md) | [presentation](presentations/presentation_lab_02.md) |
-| Lab 03 | Hugging Face: sentiment analysis và fine-tuning | Chương 4 — Practice 3 | [description](labs/lab03/description_lab_03.md) | [presentation](presentations/presentation_lab_03.md) |
-| Lab 04 | CNN cho phân loại ảnh và object detection | Chương 5 — Practice 5 | [description](labs/lab04/description_lab_04.md) | [presentation](presentations/presentation_lab_04.md) |
-| Lab 05 | RNN, LSTM, GRU cho dữ liệu chuỗi | Chương 6 — Practice | [description](labs/lab05/description_lab_05.md) | [presentation](presentations/presentation_lab_05.md) |
+| Lab 01 | Phân loại FashionMNIST với PyTorch | Chương 2 — Practice 1 | [description](labs/lab01/description_lab_01.md) | [presentation](labs/lab01/presentation_lab_01.md) |
+| Lab 02 | Transfer learning và fine-tuning mô hình pretrained | Chương 3 — Practice 2 | [description](labs/lab02/description_lab_02.md) | [presentation](labs/lab02/presentation_lab_02.md) |
+| Lab 03 | Hugging Face: sentiment analysis và fine-tuning | Chương 4 — Practice 3 | [description](labs/lab03/description_lab_03.md) | [presentation](labs/lab03/presentation_lab_03.md) |
+| Lab 04 | CNN cho phân loại ảnh và object detection | Chương 5 — Practice 5 | [description](labs/lab04/description_lab_04.md) | [presentation](labs/lab04/presentation_lab_04.md) |
+| Lab 05 | RNN, LSTM, GRU cho dữ liệu chuỗi | Chương 6 — Practice | [description](labs/lab05/description_lab_05.md) | [presentation](labs/lab05/presentation_lab_05.md) |
 
 Chương 1 không có bài Practice trong slide. Chương 1 là kiến thức nền, được dùng làm phần mở đầu trong presentation của các lab.
 

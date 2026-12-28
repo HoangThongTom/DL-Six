@@ -30,7 +30,7 @@ Thực hiện theo 7 bước trong slide: cài môi trường, nạp mô hình p
 ## Tài liệu
 
 * [Đề bài chi tiết](description_lab_02.md)
-* [Presentation](../../presentations/presentation_lab_02.md)
+* [Presentation](presentation_lab_02.md)
 * TensorBoard tutorial: https://pytorch.org/tutorials/intermediate/tensorboard_tutorial.html
 
 ## File code

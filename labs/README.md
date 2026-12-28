@@ -9,6 +9,7 @@ labs/
 └── lab0X/
     ├── README.md               # Tóm tắt lab: mục tiêu, nội dung, sản phẩm cần nộp
     ├── description_lab_0X.md   # Đề bài chi tiết: đề gốc, yêu cầu, sản phẩm, tiêu chí nghiệm thu
+    ├── presentation_lab_0X.md  # Đề cương presentation của lab
     ├── report/                 # Báo cáo: index.html (trang báo cáo), assets/
     └── output/                 # Kết quả thực nghiệm (không đưa vào Git)
 ```

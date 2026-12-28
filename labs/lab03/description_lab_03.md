@@ -134,5 +134,5 @@ Sau khi hoàn thành lab, sinh viên cần:
 ## 9. Quan hệ tài liệu
 
 * [README.md](README.md): tóm tắt lab.
-* [Presentation Lab 03](../../presentations/presentation_lab_03.md): đề cương trình bày.
+* [Presentation Lab 03](presentation_lab_03.md): đề cương trình bày.
 * Nguồn đề bài: `Tài liệu DL/Chapter 4 - FINE-TUNE MODELS AND TRAINING ALGORITHMS-3.pdf`, trang Practice 3.

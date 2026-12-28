@@ -1,6 +1,6 @@
 # Presentation của các lab
 
-Thư mục này chứa đề cương presentation cho từng lab. Mỗi file là khung trình bày theo slide: nội dung cần nói, nguồn lấy từ chương nào, thời lượng gợi ý và câu hỏi dự kiến.
+Thư mục này chứa đề cương presentation cho từng lab. Đề cương của từng lab nằm trong thư mục lab tương ứng (`labs/lab0X/presentation_lab_0X.md`); thư mục này chỉ giữ README và đề cương riêng cho topic VLM. Mỗi file là khung trình bày theo slide: nội dung cần nói, nguồn lấy từ chương nào, thời lượng gợi ý và câu hỏi dự kiến.
 
 ## Nguyên tắc
 
@@ -23,9 +23,9 @@ Thư mục này chứa đề cương presentation cho từng lab. Mỗi file là
 
 ## Danh sách presentation
 
-* [Lab 01 — FashionMNIST với PyTorch](presentation_lab_01.md)
-* [Lab 02 — Transfer learning và fine-tuning](presentation_lab_02.md)
-* [Lab 03 — Hugging Face](presentation_lab_03.md)
-* [Lab 04 — CNN và object detection](presentation_lab_04.md)
-* [Lab 05 — RNN cho dữ liệu chuỗi](presentation_lab_05.md)
+* [Lab 01 — FashionMNIST với PyTorch](../labs/lab01/presentation_lab_01.md)
+* [Lab 02 — Transfer learning và fine-tuning](../labs/lab02/presentation_lab_02.md)
+* [Lab 03 — Hugging Face](../labs/lab03/presentation_lab_03.md)
+* [Lab 04 — CNN và object detection](../labs/lab04/presentation_lab_04.md)
+* [Lab 05 — RNN cho dữ liệu chuỗi](../labs/lab05/presentation_lab_05.md)
 * [Topic VLM — CLIP và đối sánh ảnh – văn bản](presentation_topic_vlm_clip.md)

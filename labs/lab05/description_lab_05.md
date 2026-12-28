@@ -133,5 +133,5 @@ Ghi rõ:
 ## 9. Quan hệ tài liệu
 
 * [README.md](README.md): tóm tắt lab.
-* [Presentation Lab 05](../../presentations/presentation_lab_05.md): đề cương trình bày.
+* [Presentation Lab 05](presentation_lab_05.md): đề cương trình bày.
 * Nguồn đề bài: `Tài liệu DL/Chapter 6 - RNNs.pdf`, trang Practice.
