@@ -37,3 +37,15 @@ labs/
 * Không thêm dữ liệu, checkpoint hoặc output vào Git.
 * Đề bài gốc từ slide luôn được giữ nguyên văn và ghi rõ nguồn.
 * Nếu đề trong slide không đầy đủ, ghi rõ phần nào là diễn giải.
+
+## Dữ liệu đã tải về
+
+Dữ liệu nằm trong `data/` của từng lab và không đưa vào Git (xem `.gitignore`).
+
+| Lab | Thư mục | Nội dung | Nguồn |
+| --- | --- | --- | --- |
+| Lab 01 | `lab01/data/FashionMNIST/raw/` | 4 file `.gz` và 4 file idx đã giải nén (train/test images và labels) | `https://ossci-datasets.s3.amazonaws.com/mnist/` |
+| Lab 02 | `lab02/data/` | `cifar-10-python.tar.gz` và thư mục đã giải nén `cifar-10-batches-py/` | `https://data.brainchip.com/dataset-mirror/cifar10/cifar-10-python.tar.gz` |
+| Lab 03 | `lab03/data/imdb/` | `train`, `test`, `unsupervised` (file parquet của Hugging Face) | `https://huggingface.co/datasets/stanfordnlp/imdb` |
+| Lab 04 | `lab04/data/coco128/` | 128 ảnh và 128 file nhãn YOLO (chỉ là bộ mẫu; thay bằng bộ dữ liệu lớp quy định nếu có) | `https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip` |
+| Lab 05 | `lab05/data/tinyshakespeare/input.txt` | Văn bản mẫu cho sinh văn bản theo ký tự (40.000 dòng) | `https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt` |
