@@ -41,4 +41,4 @@ Phần B — Object detection:
 
 ## File code
 
-* `cnn_object_detection.py`: file code cua lab. Hien chi co ghi chu, chua co ma nguon.
+* `cnn_object_detection.ipynb`: notebook cua lab. Hien chi co ghi chu, chua co ma nguon.

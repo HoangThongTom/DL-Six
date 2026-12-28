@@ -46,4 +46,4 @@ Làm quen thư viện Hugging Face. Dùng mô hình đã huấn luyện sẵn đ
 
 ## File code
 
-* `huggingface_sentiment.py`: file code cua lab. Hien chi co ghi chu, chua co ma nguon.
+* `huggingface_sentiment.ipynb`: notebook cua lab. Hien chi co ghi chu, chua co ma nguon.

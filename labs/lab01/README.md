@@ -36,4 +36,4 @@ Làm quen quy trình PyTorch: tensor, Dataset/DataLoader, transforms, xây dựn
 
 ## File code
 
-* `fashionmnist_pytorch.py`: file code cua lab. Hien chi co ghi chu, chua co ma nguon.
+* `fashionmnist_pytorch.ipynb`: notebook cua lab. Hien chi co ghi chu, chua co ma nguon.

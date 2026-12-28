@@ -34,4 +34,4 @@ Hiểu dữ liệu chuỗi và cách biểu diễn chuỗi cho RNN. Xây dựng 
 
 ## File code
 
-* `rnn_sequence.py`: file code cua lab. Hien chi co ghi chu, chua co ma nguon.
+* `rnn_sequence.ipynb`: notebook cua lab. Hien chi co ghi chu, chua co ma nguon.

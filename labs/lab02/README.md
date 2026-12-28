@@ -35,4 +35,4 @@ Thực hiện theo 7 bước trong slide: cài môi trường, nạp mô hình p
 
 ## File code
 
-* `transfer_finetune.py`: file code cua lab. Hien chi co ghi chu, chua co ma nguon.
+* `transfer_finetune.ipynb`: notebook cua lab. Hien chi co ghi chu, chua co ma nguon.
